@@ -1,3 +1,16 @@
+'''
+┌───────────────────────────────────────────────────────────────────────────┐
+│                            Password Keeper                                │
+├───────────────────────────────────────────────────────────────────────────┤
+│ Name: Olivia Neuhauser                                                    │
+| Course: CS1                                                               |
+│                                                                           │
+│ Description:  A collection of functions to store given or generated       |
+| websites and their corresponding usernames and passwords                  |
+└───────────────────────────────────────────────────────────────────────────┘
+'''
+
+
 import time 
 import random
 import csv
@@ -44,6 +57,17 @@ def add_credentials(web_list, user_list, pass_list):
                 print(f"Credentials for {website} saved.")
 
 def print_all(web_list, user_list, pass_list):
+    '''
+    Function that prints all stored values for websites and corresponding usernames/passwords
+    Args:
+        web_list(list): list of websites
+        user_list(list): list of usernames
+        pass_list(list): list of passwords
+    Print/Return:
+        Prints parallel combinations of websites, usernames, and passwords for however many entries there have been
+    Raises:
+        If web_list is empty, tells user that there is no data available to display
+    '''
     if not web_list: 
         print("No data is available to display. ")
     else: 
@@ -51,6 +75,17 @@ def print_all(web_list, user_list, pass_list):
             print(f"Website: {web_list[i]} | Username: {user_list[i]} | Password: {pass_list[i]}")
 
 def find_website(web_list, user_list, pass_list): 
+    '''
+    Function to find the credentials for a specific given website
+    Args:
+        web_list(list): list of websites
+        user_list(list): list of usernames
+        pass_list(list): list of passwords
+    Print/Return:
+        Prints app searched for and matching username/password for confirmation
+    Raises:
+        Tells user if credentials have not been found
+    '''
     search = input("Enter website name to find: ")
 
     if search in web_list:
@@ -62,6 +97,19 @@ def find_website(web_list, user_list, pass_list):
         print(f"{search} credentials not found. ")
 
 def change_creds(web_list, user_list, pass_list):
+    '''
+    Function to reenter and replace passwords/credentials for websites which already have information
+    Args:
+        web_list(list): List of websites
+        user_list(list): List of usernames
+        pass_list(list): List of passwords
+    Print/Return: 
+        newuser(str): Prompts user to enter new username
+        newpass(str): Prompt user to enter new password
+        Tells user if credentials have been successfully changed
+    Raises:
+        Checks for credentials and tells user if not found
+    '''
     search = input("Enter website name to change credentials for: ")
 
     if search in web_list:
@@ -81,6 +129,15 @@ def change_creds(web_list, user_list, pass_list):
         print(f"{search} credentials not found.")
 
 def generate(length):
+    '''
+    Function to generate password of random characters from a list of capital letters, lowercase letters, numbers, and special characters.
+    Args:
+        length(int): Desired length of password provided by user
+    Print/Return:
+        pwd(str): After shuffling and joining a list of random characters of a certain length, returns the generated password
+    Raises:
+        None
+    '''
     capitals = list("ABCDEFGHIJKLMNOPQRSTUVWXYZ")
     lowers = list("abcdefghijklmnopqrstuvwxyz")
     numbers = list("1234567890")
@@ -177,7 +234,7 @@ except NameError:
 
 tries = 5
 while True: 
-    enter = input("\nPlease enter your password: ")
+    enter = input("\nPlease enter your password to access the menu: ")
     
     if enter == userpassword:
         print("Access granted!")
