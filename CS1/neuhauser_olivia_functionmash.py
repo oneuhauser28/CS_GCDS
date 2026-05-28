@@ -1,7 +1,7 @@
-import random                                                               #imports the random library
+import random                                                               
 import time 
 
-def prechorus():                                                            #new function called prechorus
+def prechorus():                                                            
     '''
     Prechorus of a song to reduce lines needed for a song
     Args: 
@@ -15,11 +15,11 @@ def prechorus():                                                            #new
     print("""                                                            
 No fears alone at night, she's sailing through the crowd
 In her ears the phones are tight and the music's playing loud
-          """)                                                              #prints prechorus when called
+          """)                                                              
 
 
     
-def chorus():                                                               #new function called chorus
+def chorus():                                                               
     '''
     Chorus of a song to reduce lines needed for a song
     Args: 
@@ -40,10 +40,10 @@ And the story was whatever was the song what it was
 Roller girl, don't worry
 DJ, play the movies 
 All night long (all night long)
-          """)                                                              #prints chorus when called
+          """)                                                              
 
 
-def sing_song():                                                            #new function called sing_song
+def sing_song():                                                            
     '''
     Function which uses previous function prechorus and chorus to reduce lines needed to print the lyrics of a song
     Args: 
@@ -63,8 +63,8 @@ Well, the cars do the usual dances
 Same old cruise and the curbside crawl
 But the roller girl she's taking chances
 They just love to see her take them all
-          """ )                                                             #prints first part of song lyrics
-    prechorus()                                                             #calls prechorus function
+          """ )                                                             
+    prechorus()                                                             
     time.sleep(0.5)
     print("""
 Hallelujah, here she comes
@@ -75,9 +75,9 @@ You know, she used to have to wait around
 She used to be the lonely one
 But now that she can skate around town
 She's the only, only one 
-          """)                                                              #prints next part of song lyrics
-    prechorus()                                                             #calls prechorus function
-    chorus()                                                                #calls chorus function
+          """)                                                              
+    prechorus()                                                             
+    chorus()                                                                
     time.sleep(0.5)
     print("""
 She tortures taxi drivers just for fun
@@ -88,9 +88,9 @@ She got her own world in the city
 You can't intrude on her, no-no, no-no
 She got her own world in the city
 The city's been so rude to her
-          """)                                                              #prints next part of song lyrics 
-    prechorus()                                                             #calls prechorus function
-    chorus()                                                                #calls chorus function
+          """)                                                              
+    prechorus()                                                             
+    chorus()                                                                
     time.sleep(0.5)
     print("""
 Slipping and sliding
@@ -101,10 +101,10 @@ Skate away
 Skate away
 She's going singing, 'Shala shalay, hey hey'
 Skate away
-          """)                                                              #prints final part of song 
+          """)                                                              
     
 
-def add(a,b):                                                               #new function called add 
+def add(a,b):                                                               
     '''
     Function which adds two numbers together
     Args: 
@@ -115,7 +115,7 @@ def add(a,b):                                                               #new
     Raises: 
         None
     '''
-    print(a + b)                                                            #prints the value of two given numbers combined
+    print(a + b)                                                           
 
 def print_list(alist):
     '''
@@ -271,7 +271,7 @@ def get_initials():
     first_initial = names[0][0].upper()           #variable first_initial takes first letter of first word in name, turns uppercase
     last_initial = names[1][0].upper()            #variable last_initial takes first letter of second word in name, turns uppercase
 
-    return(f"{first_initial}.{last_initial}.")     #stores the capitalized initals with a period between them
+    return(f"{first_initial}.{last_initial}.")     #stores the capitalized initials with a period between them
 
 
 def replace_character(word, old_letter, new_letter):
@@ -282,7 +282,7 @@ def replace_character(word, old_letter, new_letter):
         old_letter(str): letter which will be replaced
         new_letter(str): letter which will replace all instances of old_letter
     Return/Print:
-        result(str): prints the result of replaceing all of a certain letter in a given word with a different letter
+        result(str): prints the result of replacing all of a certain letter in a given word with a different letter
     Raises: 
         None
     '''
@@ -308,7 +308,7 @@ def main():
         ValueError: If user makes a selection that is not on the list, they will be informed and returned to the menu. 
     '''
     while True: 
-        time.sleep(2)
+        time.sleep(2) 
         print("\n---Options---")
         print("1. Sing song (Skateaway - Dire Straits)")
         print("2. Add two numbers together")
